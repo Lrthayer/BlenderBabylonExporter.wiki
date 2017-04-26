@@ -26,7 +26,27 @@ This project was designed to add more features to the Blender-to-Babylon Exporte
 2. Run Script
 3. The file will show up in the same directory as your blender file named “blend#erLogic.json”
 
-•
+•	Exporting the json file 
+
+1. Add BlenderScript.py to your script editor within blender. 
+2. Run Script
+3. The file will show up in the same directory as your blender file.
+
+•	Adding Babylon.js file to Html file
+
+1. Use our html template file to use your Babylon file
+2. find createScene Function within the html script near the bottom of html file.
+3. Find “BABYLON.SceneLoader.Load” and add Babylon script to the second argument of the function.
+
+•	Adding the json file
+
+1. Go into our html template file. 
+2. Find $.getJSON 
+3. Add your json file there. 
+
+•	Using our Html Template
+
+Need to use a web server to be able to run the html file.
 
 # How to add more features:
 
