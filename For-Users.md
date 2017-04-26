@@ -12,7 +12,7 @@ This project was designed to add more features to the Blender-to-Babylon Exporte
 
 
 
-# ** How to export from Blender to Babylon:**
+# How to export from Blender to Babylon:
 
  •	Exporting the Babylon.js file
 
