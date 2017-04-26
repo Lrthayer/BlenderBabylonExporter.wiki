@@ -1,8 +1,8 @@
-Summary:
+# **Summary:**
 
 
 
-Requirements:
+**# Requirements:**
 
 •	Babylon Exporter 
 
@@ -26,9 +26,10 @@ How to export from Blender to Babylon:
 2. Run Script
 3. The file will show up in the same directory as your blender file named “blenderLogic.json”
 
-•	
-How to add more features:
+•
+
+**# How to add more features:**
 
 
 
-What works so far:
+**# What works so far:**
