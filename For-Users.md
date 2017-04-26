@@ -28,8 +28,8 @@
 
 •
 
-#** How to add more features:**
+# ** How to add more features:**
 
 
 
-#** What works so far:**
+# ** What works so far:**
