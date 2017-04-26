@@ -1,5 +1,5 @@
 # **Summary:**
-
+This project was designed to add more features to the Blender-to-Babylon Exporter. The goal for this project is to export blender to Babylon with its game logic. Also to support physics after you export it to Babylon. 
 
 
 # **Requirements:**
