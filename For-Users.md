@@ -42,8 +42,7 @@ This project was designed to add more features to the Blender-to-Babylon Exporte
 
 Need to use a web server to be able to run the html file.
 
-# How to add more features:
-
-
-
 # What works so far:
+Sensors: Keyboard, Collision, Always, Message, Property - All of these sensors work but with no support for Level, pulse(neg or pos). They all do however have support for tap and invert except for the Property Sensor.
+
+Actuators: Visibility, Parent, Message, Property, Game(only quit and restart).
