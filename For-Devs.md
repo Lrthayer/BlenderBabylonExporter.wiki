@@ -10,7 +10,5 @@ if you want to try to add a sensor that we currently don't support refer to the 
 # Adding An Actuator
 basically the same process as a Sensor except you don't need to worry about sensors or calling another object(or at least you won't have to) 
 
-![](http://cs.iupui.edu/~adgolubs/BlenderBabylonExporter/blenderFiles/space1.png)
-
 # What About Controllers? 
 early on in this prototype we decided that it was more important to prove the idea was possible than to attempt to keep all functionality the same. Now that we see that it is indeed possible to convert blender logic bricks to babylon with a decent success rate it seems only logically to add them to this project. With that being said we iterate through all objects-sensors-controllers-actuators in our template html, while doing so we changed the structure to objects-sensors-actuators by getting all the actuators attached to all the controllers attached to each sensor then placing them in an array under each sensor in a property called setActuators. So creating a ControllerFactory with a similar structure as the Senor and Actuator Factories would more than likely work.
